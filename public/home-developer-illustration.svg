@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960" role="img" aria-labelledby="title description">
+  <title id="title">A developer's quiet workspace</title>
+  <desc id="description">A warm, dark-toned illustration of a laptop, notebook, coffee, and desk lamp.</desc>
+  <rect width="960" height="960" fill="#191917"/>
+  <path d="M0 0h960v960H0z" fill="#20201d"/>
+  <path d="M0 0h960v960H0z" fill="none" stroke="#31312d" stroke-width="2"/>
+  <path d="M92 0v960M868 0v960M0 126h960M0 834h960" stroke="#ffffff" stroke-opacity=".045" stroke-width="2"/>
+  <path d="M100 672 405 520l476 173-300 170z" fill="#55534d"/>
+  <path d="m100 672 481 191v42L100 713z" fill="#34332f"/>
+  <path d="m581 863 300-170v43L581 905z" fill="#292825"/>
+  <path d="m236 353 376-142 176 84-376 147z" fill="#090a09"/>
+  <path d="m236 353 376 89v248L236 576z" fill="#292a27"/>
+  <path d="m612 442 176-147v247L612 690z" fill="#171816"/>
+  <path d="m266 368 337-124v177l-337 99z" fill="#303530"/>
+  <path d="m299 389 120-44m-120 67 179-66m-179 89 139-52m-139 75 213-79m-213 101 170-63m-170 87 126-47" stroke="#a9aca1" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="m299 412 10 3m0 20 10 3m0 20 10 3m0 20 10 3" stroke="#d98955" stroke-width="8" stroke-linecap="round"/>
+  <path d="m419 346 124-46m-124 69 174-65m-174 88 122-45" stroke="#72786d" stroke-width="7" stroke-linecap="round"/>
+  <path d="m355 641 257 49 175-113" fill="none" stroke="#77766e" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m326 596 18-99 100-42 14 114-101 39z" fill="#d2c8b7"/>
+  <path d="m344 500 100-43m-104 62 105-44m-109 64 106-45m-110 65 105-44m-109 64 103-43" stroke="#858078" stroke-width="3" opacity=".65"/>
+  <path d="M711 650c0-53 34-88 74-88s74 35 74 88v13H711z" fill="#282925"/>
+  <path d="M727 594c24-24 64-24 88 0" fill="none" stroke="#d98955" stroke-width="6"/>
+  <path d="M745 578v-19m80 19v-19" stroke="#d98955" stroke-width="6" stroke-linecap="round"/>
+  <path d="M765 557h31v13h-31z" fill="#d98955"/>
+  <path d="M738 666h93v10h-93z" fill="#171816"/>
+  <path d="M146 594v-151l90-55v141" fill="none" stroke="#8a887f" stroke-width="12"/>
+  <path d="m180 416 103-69 99 40-105 70z" fill="#d98955"/>
+  <path d="m208 434 175-47-10 34-166 50z" fill="#b96c42"/>
+  <path d="m275 464-89 126m89-126 78 47m-78-47-5-81" fill="none" stroke="#74736b" stroke-width="10"/>
+  <path d="M153 601c-26-13-41-38-36-62 29 1 50 17 58 45m-22-12c-9-33 0-60 24-79 20 21 21 49 3 77m-7-32c8-30 30-45 61-44 1 29-13 51-43 63" fill="#777d69"/>
+  <path d="m157 600 24-66m-22 52 62-48" stroke="#a7a78e" stroke-width="4"/>
+  <path d="M96 737h768" stroke="#d98955" stroke-opacity=".6" stroke-width="3"/>
+  <circle cx="803" cy="164" r="44" fill="#d98955"/>
+  <path d="M803 139v50m-25-25h50" stroke="#24231f" stroke-width="7" stroke-linecap="round"/>
+</svg>
