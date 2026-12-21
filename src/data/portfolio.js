@@ -2,7 +2,7 @@ export const projects = [
   {
     id: "ewallet",
     number: "01",
-    name: "7 E-Wallet",
+    name: "E-Wallet",
     category: "Fintech platform",
     year: "2026",
     type: "Fullstack",
